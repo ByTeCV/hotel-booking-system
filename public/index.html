@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Primary Meta Tags -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#667eea" />
+    <meta
+      name="description"
+      content="LuxStay - Find your perfect hotel stay with luxury accommodations, best prices, and world-class amenities. Book your dream vacation today!"
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://yourusername.github.io/hotel-booking-system/"
+    />
+    <meta property="og:title" content="LuxStay - Luxury Hotel Booking System" />
+    <meta
+      property="og:description"
+      content="Find your perfect hotel stay with luxury accommodations, best prices, and world-class amenities."
+    />
+    <meta property="og:image" content="%PUBLIC_URL%/social-preview.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta
+      property="twitter:url"
+      content="https://yourusername.github.io/hotel-booking-system/"
+    />
+    <meta
+      property="twitter:title"
+      content="LuxStay - Luxury Hotel Booking System"
+    />
+    <meta
+      property="twitter:description"
+      content="Find your perfect hotel stay with luxury accommodations, best prices, and world-class amenities."
+    />
+    <meta property="twitter:image" content="%PUBLIC_URL%/social-preview.png" />
+
+    <!-- Keywords for SEO -->
+    <meta
+      name="keywords"
+      content="hotel booking, luxury hotels, vacation rentals, travel, accommodation, book hotel, resorts, LuxStay"
+    />
+
+    <!-- Author -->
+    <meta name="author" content="LuxStay Team" />
+
+    <!-- Preload critical fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>LuxStay - Luxury Hotel Booking & Resort Reservations</title>
+
+    <style>
+      /* Loading animation */
+      .loading-screen {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        color: white;
+        font-family: "Inter", sans-serif;
+      }
+
+      .loading-spinner {
+        width: 50px;
+        height: 50px;
+        border: 4px solid rgba(255, 255, 255, 0.3);
+        border-top: 4px solid white;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin-bottom: 20px;
+      }
+
+      .loading-text {
+        font-size: 1.2rem;
+        font-weight: 500;
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      /* Hide loading screen when app loads */
+      .app-loaded .loading-screen {
+        display: none;
+      }
+    </style>
+
+    <script>
+      // Simple loading state management
+      window.addEventListener("load", function () {
+        document.body.classList.add("app-loaded");
+      });
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <div
+        style="
+          text-align: center;
+          padding: 50px;
+          font-family: Arial, sans-serif;
+        "
+      >
+        <h1>JavaScript Required</h1>
+        <p>You need to enable JavaScript to run this application.</p>
+        <p>
+          LuxStay is a modern web application that requires JavaScript for the
+          best user experience.
+        </p>
+      </div>
+    </noscript>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+      <div class="loading-spinner"></div>
+      <div class="loading-text">Loading LuxStay...</div>
+    </div>
+
+    <div id="root"></div>
+
+    <!-- Simple analytics (optional) -->
+    <script>
+      // Basic page view tracking
+      window.addEventListener("load", function () {
+        if (typeof gtag !== "undefined") {
+          gtag("config", "GA_MEASUREMENT_ID");
+        }
+        console.log("LuxStay Hotel Booking System loaded successfully!");
+      });
+    </script>
+  </body>
+</html>

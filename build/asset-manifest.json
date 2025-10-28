@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/hotel-booking-system/static/js/main.d2b2d665.js",
+    "index.html": "/hotel-booking-system/index.html",
+    "main.d2b2d665.js.map": "/hotel-booking-system/static/js/main.d2b2d665.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.d2b2d665.js"
+  ]
+}
